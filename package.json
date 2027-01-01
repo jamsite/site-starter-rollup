@@ -4,18 +4,23 @@
   "version": "1.0.0",
   "description": "Jamsite rollup starter site.",
   "scripts": {
-    "start": "npx jamsite start",
-    "inspect": "npx --node-arg=--inspect jamsite start",
-    "dev": "npx jamsite start-dev"
+    "start": "jamsite start",
+    "inspect": "node --inspect node_modules/@jamsite/jamsite-cli/bin/jamsite.js start",
+    "dev": "jamsite start-dev",
+    "build": "jamsite build"
   },
   "author": "Aleksandr Tsertkov <tsertkov@gmail.com>",
   "license": "MIT",
+  "engines": {
+    "node": ">=22.22.0"
+  },
   "dependencies": {
-    "@jamsite/jamsite": "0.0.x"
+    "@jamsite/jamsite": "0.0.x",
+    "@jamsite/jamsite-cli": "0.0.x"
   },
   "devDependencies": {
     "@jamsite/jamsite-dev": "0.0.x",
-    "rollup": "^1.29.0",
-    "rollup-plugin-output-manifest": "^1.0.2"
+    "rollup": "^5.2.1",
+    "rollup-plugin-output-manifest": "^2.0.0"
   }
 }
