@@ -3,7 +3,7 @@ const outputManifest = require('rollup-plugin-output-manifest').default
 
 const src = path.join(__dirname, 'src')
 
-export default {
+module.exports = {
   input: path.join(src, 'scripts', 'main.js'),
   output: {
     file: path.join(src, 'public', 'scripts', 'main.rollup.js'),
